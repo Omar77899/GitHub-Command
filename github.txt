@@ -6,8 +6,8 @@ git config --global user.name
 git config --global user.email
 
 add user
-git config --global user.name "asif-daffodil"
-git config --global user.email "asidbddhk4v@gmail.com"
+git config --global user.name "Omar77899"
+git config --global user.email "omarhossain7789@gmail.com"
 
 for add
 git init
