@@ -1,18 +1,20 @@
-
-
-
-check
+//check
 git config --global user.name
 git config --global user.email
 
-add user
+//add user
 git config --global user.name "Omar77899"
 git config --global user.email "omarhossain7789@gmail.com"
 
-for add
+//for add
 git init
 git add .
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/mukta220063/demoproject.git
 git push -u origin main
+
+//for files update
+git add .
+git commit -m "file update"
+git push origin main
